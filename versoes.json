@@ -263,5 +263,22 @@
     "tamanho": 4098972,
     "notas": "Suporte a teclado controlador: toque Kontakt, Keyscape e outros instrumentos VST3 pelo teclado (botão Teclado). Camadas, volume, transpor, pânico; o timbre guarda o som do teclado. O afinador agora cala só a guitarra.",
     "data": "2026-11-23"
+  },
+  "mural": {
+    "nome": "MURAL",
+    "descricao": "Mural da turma",
+    "detalhes": "Monta o mural 90x60 da turma no fundo fixo: arraste as fotos dos formandos e dos professores, digite a escola e o ano, e ele distribui tudo por igual (diretor e vice primeiro, lado a lado).",
+    "grupo": "Fotografia",
+    "ordem": 15,
+    "appid": "{11E10AA0-C891-4A25-8F63-C0D7058EC7A7}",
+    "exe": "MURAL.exe",
+    "versao": "1.1",
+    "urls": [
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/mural-v1.1/Instalar-MURAL-1.1.exe"
+    ],
+    "sha256": "83f6037b288c99a4980532c91aeaba53b11cd1b4d015d9f0f4198a42c69c35c1",
+    "tamanho": 49979492,
+    "notas": "Primeira versão: mural 90x60 da turma, formandos e professores distribuídos por igual, diretor e vice lado a lado, prévia ao vivo, Novo mural.",
+    "data": "2026-11-30"
   }
 }
