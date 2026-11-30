@@ -36,15 +36,15 @@
     "ordem": 3,
     "appid": "{236C29E7-A3EF-4DC1-9327-091882D2E825}",
     "exe": "Estudio Bridge.exe",
-    "versao": "1.21.0",
+    "versao": "1.22.1",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.21.0/Instalar-TRAVELLER-1.21.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.22.1/Instalar-TRAVELLER-1.22.1.exe"
     ],
-    "sha256": "1d73429cebc733ebe65c935513be98dba53fc571a7ab0f6152647500e104e5a4",
-    "tamanho": 46667356,
-    "notas": "Botão IDENT: abre as fotos selecionadas direto no IDENT (Ctrl+Alt+I ou botão direito), junto com os RAW de mesmo nome. O Lote também recarrega a pasta depois de gravar as fotos.",
+    "sha256": "7957e7a8c90f9bbaf8f923aa6d8fa1eb8515afab9600a6ed0a36d22c6fb3297b",
+    "tamanho": 46681542,
+    "notas": "Barra de endereço igual à do Explorer: clique no vazio (ou Ctrl+L) para copiar/colar o endereço; botão direito copia. Lote: destino Nenhum e Ignorar os Salvar como da ação.",
     "detalhes": "Navega pelas pastas com miniaturas rápidas, marca rótulos e estrelas que o Adobe Bridge entende, mostra a foto em tela cheia e encontra as IDs dos formulários.",
-    "data": "2026-11-27"
+    "data": "2026-11-30"
   },
   "ferramentas": {
     "nome": "FORGE",
