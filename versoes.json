@@ -121,15 +121,15 @@
     "ordem": 1,
     "appid": "{458033A0-A130-44E1-9D3E-0B1E92CF8B4F}",
     "exe": "Estudio FaceSort.exe",
-    "versao": "1.6.1",
+    "versao": "1.7",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/facesort-v1.6.1/Instalar-PRISMA-1.6.1.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/facesort-v1.7/Instalar-PRISMA-1.7.exe"
     ],
-    "sha256": "b05df56bff731acbd2691184522e1113287b9f425e4b9f22124591a7f2ba1837",
-    "tamanho": 268345869,
-    "notas": "Ao fechar o PRISMA ou clicar em Novo evento, o cache e as correções do evento são apagados: o próximo evento começa limpo, sem nada de outras separações.",
+    "sha256": "661d90811aff277248edf9dfe51cd6ec7b76fed650c2ddfd0ccc3e0ee14e21d7",
+    "tamanho": 266555815,
+    "notas": "Gêmeos: marque se o par é gêmeos (pessoas diferentes) ou a mesma pessoa (ficha duplicada). Gêmeos não recebem mais as fotos um do outro; empate vai para Dúvidas.",
     "detalhes": "Reconhece o rosto de cada formando pelas fotos de amostra e copia as fotos dele para uma pasta própria. Distingue foto de destaque, de grupo e de fundo, e separa as dúvidas para revisão.",
-    "data": "2026-11-16"
+    "data": "2026-12-01"
   },
   "sequencia": {
     "nome": "CHRONOS",
