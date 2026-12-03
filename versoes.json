@@ -243,14 +243,14 @@
     "ordem": 14,
     "appid": "{CA926759-6792-4544-9FFF-D6BB752B885B}",
     "exe": "AURA.exe",
-    "versao": "1.0.1",
+    "versao": "1.0.3",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/editor-v1.0.1/Instalar-AURA-1.0.1.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/editor-v1.0.3/Instalar-AURA-1.0.3.exe"
     ],
-    "sha256": "b14735adfbc33a0e144cd2a4cc12e5cc552b8226274b7dca5a76d4b84bad5bbd",
-    "tamanho": 61669839,
-    "notas": "Ações: trocar de foto agora entra na gravação, como no Photoshop (copiar da foto anterior e colar na atual).",
-    "data": "2026-11-18"
+    "sha256": "4c695c9d7f50445267670e34e42199cdd825fa13a1334c579d20f85558c009c5",
+    "tamanho": 61676742,
+    "notas": "Lote do TRAVELLER: ações que copiam de outra foto (a arte) agora abrem essa foto sozinhas (regrave a ação); os Salvar como/cópia/Exportar da ação valem no Lote.",
+    "data": "2026-12-03"
   },
   "stage": {
     "nome": "STAGE",
