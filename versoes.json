@@ -289,13 +289,13 @@
     "ordem": 16,
     "appid": "{B333AB92-0B82-423A-B554-2D773009470C}",
     "exe": "LUMI 2.exe",
-    "versao": "1.1",
+    "versao": "1.4",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/lumi2-v1.1/Instalar-LUMI-2-1.1.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/lumi2-v1.4/Instalar-LUMI-2-1.4.exe"
     ],
-    "sha256": "a3e4f01c316afb0d6c57be62bbc2941173f8707bb0af57cf8c0be83184cf8931",
-    "tamanho": 563002912,
-    "notas": "Primeira versão no STUDIO: os 5 retoques com IA em lote no próprio PC (luz, cor, limpar o fundo, câmera 85 mm, post e story). Desfoca mais o fundo quando há pessoas ou multidão atrás.",
-    "data": "2026-12-03"
+    "sha256": "7bdb623480056d21dc9fa697f2389d0c70a773ba013465dd3dcbc10138358583",
+    "tamanho": 563050735,
+    "notas": "Formando na frente da fileira fica nítido sozinho e a fileira toda desfoca; pessoa atrás com rosto grande também desfoca; não apaga mais mão e canudo; corrige erro da prévia com pessoas atrás e do detector de rostos; leitura dos cenários bem mais rápida (guarda o que já leu).",
+    "data": "2026-12-04"
   }
 }
