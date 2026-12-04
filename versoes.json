@@ -3,14 +3,14 @@
     "nome": "STUDIO",
     "appid": "{EC1F15E1-90A6-4F2C-B865-CBD14652654E}",
     "exe": "Estudio Central.exe",
-    "versao": "1.4.4",
+    "versao": "1.4.5",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/central-v1.4.4/Instalar-STUDIO-1.4.4.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/central-v1.4.5/Instalar-STUDIO-1.4.5.exe"
     ],
-    "sha256": "87977de83d02d912ff27cb849c72ef051c9feb77b57df347ec8844020c2d17c2",
-    "tamanho": 4345267,
-    "notas": "Ícone do MURAL no catálogo.",
-    "data": "2026-11-30"
+    "sha256": "639e4e8de8cf45b50c4bcb15cd7a6016abb99dbaebd5e7bf8b0008502c1a4a89",
+    "tamanho": 4346418,
+    "notas": "LUMI 2 no catálogo, com ícone próprio.",
+    "data": "2026-12-03"
   },
   "design": {
     "nome": "MUSE",
