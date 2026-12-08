@@ -36,15 +36,15 @@
     "ordem": 3,
     "appid": "{236C29E7-A3EF-4DC1-9327-091882D2E825}",
     "exe": "Estudio Bridge.exe",
-    "versao": "1.23.0",
+    "versao": "1.24.2",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.23.0/Instalar-TRAVELLER-1.23.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.24.2/Instalar-TRAVELLER-1.24.2.exe"
     ],
-    "sha256": "7a3043e6abcb7c087ab5d43c9081068827064f15adecd02c3a8c8d5277b310ac",
-    "tamanho": 46687156,
-    "notas": "Tela cheia do Espaço: anda pelas fotos com ← → (ou rodinha), por todas da pasta ou só entre as selecionadas; ao sair fica selecionada a foto onde você parou.",
+    "sha256": "8db86ec055a1aace04f66bcebfcb05c31d49254f651d421e1b0e33b839c15b0e",
+    "tamanho": 46683007,
+    "notas": "Botão Repetidas (Ctrl+Alt+R): acha fotos duplicadas, cópias e (opcional) a mesma pose fotografada de novo, e marca de Abertura (vermelho)",
     "detalhes": "Navega pelas pastas com miniaturas rápidas, marca rótulos e estrelas que o Adobe Bridge entende, mostra a foto em tela cheia e encontra as IDs dos formulários.",
-    "data": "2026-12-01"
+    "data": "2026-12-08"
   },
   "ferramentas": {
     "nome": "FORGE",
