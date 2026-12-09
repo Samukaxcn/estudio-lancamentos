@@ -36,15 +36,15 @@
     "ordem": 3,
     "appid": "{236C29E7-A3EF-4DC1-9327-091882D2E825}",
     "exe": "Estudio Bridge.exe",
-    "versao": "1.25.0",
+    "versao": "1.26.0",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.25.0/Instalar-TRAVELLER-1.25.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/bridge-v1.26.0/Instalar-TRAVELLER-1.26.0.exe"
     ],
-    "sha256": "fb39f7157878c5de23c3adf2b44f62f35b9df03c5e1b514fe041a1f770293e70",
-    "tamanho": 47013526,
-    "notas": "Botão RAW→JPG (Ctrl+Alt+J): converte NEF, CR3, CR2, ARW… em JPG na mesma pasta. Rápido (JPG de tamanho cheio da câmera, na hora) ou Revelar o RAW (qualidade máxima, cor da câmera). Opção de apagar os RAW depois de converter.",
+    "sha256": "df450f845d11af62e5e6f0a18888a890c81cd72983a687839ce5975e942c0318",
+    "tamanho": 46994049,
+    "notas": "Botão Ímpares (Ctrl+Alt+P): procura na pasta e em todas as subpastas as que têm número ÍMPAR de fotos (conta como o CHRONOS: RAW+JPG = 1 foto, retiradas não contam). Clique na pasta para abrir e arrumar.",
     "detalhes": "Navega pelas pastas com miniaturas rápidas, marca rótulos e estrelas que o Adobe Bridge entende, mostra a foto em tela cheia e encontra as IDs dos formulários.",
-    "data": "2026-12-08"
+    "data": "2026-12-09"
   },
   "ferramentas": {
     "nome": "FORGE",
