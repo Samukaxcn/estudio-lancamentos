@@ -155,15 +155,15 @@
     "ordem": 7,
     "appid": "{49D7B9DA-5444-4DDF-9954-ED85D6F28E32}",
     "exe": "Estudio Foto.exe",
-    "versao": "1.4.2",
+    "versao": "1.5",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/foto-v1.4.2/Instalar-LUMI-1.4.2.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/foto-v1.5/Instalar-LUMI-1.5.exe"
     ],
-    "sha256": "97375e277eb34e0e8aca9b1879e3a2ef9d544feab138f72427fcd563102aedfb",
-    "tamanho": 435148772,
-    "notas": "Se a placa de vídeo falhar (erro 'utf-8 codec can't decode'), o lote continua no processador em vez de perder as fotos. Erros gravados em erros.log para diagnóstico.",
+    "sha256": "e8e4eb2315f3c1a5de6043942643ddede8aaf595bdb0679d1ced0944a47312cd",
+    "tamanho": 441266648,
+    "notas": "Limite de cor da pele: fotos de câmeras que já entregam a pele laranja (ex.: Nikon com flash à noite, salão com luz amarela) não ficam mais com a pele laranja. Fotos normais saem iguais.",
     "detalhes": "Aplica presets de tratamento em centenas de fotos de uma vez: pele, cor e exposição, com cuidado especial nos rostos.",
-    "data": "2026-11-16"
+    "data": "2026-12-16"
   },
   "capas": {
     "nome": "ICONIC",
