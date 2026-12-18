@@ -208,14 +208,14 @@
     "ordem": 12,
     "appid": "{A7E7C931-7172-4DE1-9DBD-2CD375D7D5C7}",
     "exe": "ImagineTransfer.exe",
-    "versao": "1.2.0",
+    "versao": "1.2.1",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/transfer-v1.2.0/Instalar-VORTEX-1.2.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/transfer-v1.2.1/Instalar-VORTEX-1.2.1.exe"
     ],
-    "sha256": "904005d9ff46e93a46bbea14b0b85d14530ad557397b95a15efa293b420c86e2",
-    "tamanho": 5506411,
-    "notas": "Atualização automática: o VORTEX agora avisa sozinho quando sai uma versão nova e se atualiza com um clique, mesmo sem o STUDIO (Estúdio Central). As transferências em andamento continuam depois de atualizar.",
-    "data": "2026-11-19"
+    "sha256": "59bb9388339a2807f6f03b21c785d75291d103c5aabee20d54184c36c540d06a",
+    "tamanho": 5504023,
+    "notas": "• Corrigido: em alguns computadores, ao mandar enviar ou baixar, nada acontecia. Agora as transferências começam na hora.\n• Se as transferências estiverem pausadas, aparece um aviso claro com o botão \"Continuar tudo\".\n• Se der um erro inesperado num arquivo, o VORTEX tenta de novo sozinho em vez de travar a fila.",
+    "data": "2026-12-18"
   },
   "pulse": {
     "nome": "PULSE",
