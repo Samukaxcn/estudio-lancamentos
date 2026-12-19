@@ -301,18 +301,18 @@
   "multitrack": {
     "nome": "Estúdio Multitrack",
     "exe": "Estudio Multitrack.exe",
-    "versao": "1.18.1",
+    "versao": "1.19.0",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.18.1/Instalar-Estudio-Multitrack-1.18.1.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.19.0/Instalar-Estudio-Multitrack-1.19.0.exe"
     ],
-    "sha256": "e0a857cfc29d2676d4d7668919637c64fffaea511ab3adfa34fbf3e5289411ea",
-    "tamanho": 6170245,
-    "notas": "Músicas da equipe agora na nuvem Cloudflare (download sem limite diário) e em OGG (8% do tamanho). Celular abre músicas grandes sem fechar. Atualização automática no PC e no celular.",
-    "data": "2026-12-14",
+    "sha256": "2ec93826e313982feb78ebf65ddf6eefa27b1e7f41558bb15481459858f142cf",
+    "tamanho": 6197032,
+    "notas": "Layout novo estilo Playback: barra de transporte em cima, setlist em cartões com capas das músicas, tom e BPM em destaque, mixer com nomes estilo mesa de som e master vertical, botão EDITAR para marcações.",
+    "data": "2026-12-19",
     "android": {
-      "versao": "1.18.1",
-      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.18.1/Estudio-Multitrack-1.18.1.apk",
-      "tamanho": 33859588
+      "versao": "1.19.0",
+      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.19.0/Estudio-Multitrack-1.19.0.apk",
+      "tamanho": 33841748
     }
   }
 }
