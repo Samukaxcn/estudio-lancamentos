@@ -226,14 +226,14 @@
     "ordem": 13,
     "appid": "{7229519F-6C28-455B-A7AB-B0549F00E974}",
     "exe": "Pulse.exe",
-    "versao": "1.4.0",
+    "versao": "1.5.7",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/pulse-v1.4.0/Instalar-PULSE-1.4.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/pulse-v1.5.7/Instalar-PULSE-1.5.7.exe"
     ],
-    "sha256": "57d0e653d8d75da47174d727e448a4e7a329c4b621579736fbd43a7500bdb89a",
-    "tamanho": 4217071,
-    "notas": "Botão Concluído no cartão e na ficha (manda direto para Entregue). Cada cliente com a sua cor. O filtro de clientes mostra só quem tem cartão no quadro.",
-    "data": "2026-11-16"
+    "sha256": "73d165b0d7f9661d59215600ff576ff47cae52b5b886840bd34e9723303060db",
+    "tamanho": 4222374,
+    "notas": "Uma coluna para cada cliente, com a cor dele e o total em aberto; quem não tem nada fica fechado de lado. Produção por responsável no topo: fazendo, concluídos e formandos. Ao concluir, pergunta quantos formandos deram e quem fez. Botão Responder depois no álbum completo. Clicar fora não fecha mais o cadastro. Botão direito exclui cliente. Puxe o quadro com o mouse para os lados.",
+    "data": "2026-12-22"
   },
   "editor": {
     "nome": "AURA",
