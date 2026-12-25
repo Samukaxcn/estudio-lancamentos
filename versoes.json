@@ -121,15 +121,15 @@
     "ordem": 1,
     "appid": "{458033A0-A130-44E1-9D3E-0B1E92CF8B4F}",
     "exe": "Estudio FaceSort.exe",
-    "versao": "1.7",
+    "versao": "1.8.2",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/facesort-v1.7/Instalar-PRISMA-1.7.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/facesort-v1.8.2/Instalar-PRISMA-1.8.2.exe"
     ],
-    "sha256": "661d90811aff277248edf9dfe51cd6ec7b76fed650c2ddfd0ccc3e0ee14e21d7",
-    "tamanho": 266555815,
-    "notas": "Gêmeos: marque se o par é gêmeos (pessoas diferentes) ou a mesma pessoa (ficha duplicada). Gêmeos não recebem mais as fotos um do outro; empate vai para Dúvidas.",
+    "sha256": "62cc7b5cf0a1e607011e23bed28008ce26e1bcc9fb3e8e4af556410400f694bf",
+    "tamanho": 270867861,
+    "notas": "Layout novo: Turma com os rostos, Revisão, Não identificados e Exportar, com a régua da turma no topo. Não identificados agrupados por pessoa. Dúvidas: os dois formandos aparecem lado a lado com o rosto da foto, com as opções É este e Nenhum. O reconhecimento não mudou.",
     "detalhes": "Reconhece o rosto de cada formando pelas fotos de amostra e copia as fotos dele para uma pasta própria. Distingue foto de destaque, de grupo e de fundo, e separa as dúvidas para revisão.",
-    "data": "2026-12-01"
+    "data": "2026-12-25"
   },
   "sequencia": {
     "nome": "CHRONOS",
