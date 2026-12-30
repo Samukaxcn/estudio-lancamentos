@@ -310,10 +310,10 @@
     "notas": "Layout novo estilo Playback: barra de transporte em cima, setlist em cartões com capas das músicas, tom e BPM em destaque, mixer com nomes estilo mesa de som e master vertical, botão EDITAR para marcações.",
     "data": "2026-12-19",
     "android": {
-      "versao": "1.20.1",
-      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.1/Estudio-Multitrack-1.20.1.apk",
-      "tamanho": 33845948,
-      "notas": "Próxima música sempre à vista, Estéreo | L/R e E/D de cada faixa na tela principal, faders, mute e solo menores."
+      "versao": "1.20.2",
+      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.2/Estudio-Multitrack-1.20.2.apk",
+      "tamanho": 33845944,
+      "notas": "Corrigido: os botões de avançar e retroceder agora andam 2 compassos em qualquer música."
     }
   }
 }
