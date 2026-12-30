@@ -301,19 +301,18 @@
   "multitrack": {
     "nome": "Estúdio Multitrack",
     "exe": "Estudio Multitrack.exe",
-    "versao": "1.19.0",
+    "versao": "1.20.3",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.19.0/Instalar-Estudio-Multitrack-1.19.0.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.3/Instalar-Estudio-Multitrack-1.20.3.exe"
     ],
-    "sha256": "2ec93826e313982feb78ebf65ddf6eefa27b1e7f41558bb15481459858f142cf",
-    "tamanho": 6197032,
-    "notas": "Layout novo estilo Playback: barra de transporte em cima, setlist em cartões com capas das músicas, tom e BPM em destaque, mixer com nomes estilo mesa de som e master vertical, botão EDITAR para marcações.",
-    "data": "2026-12-19",
+    "sha256": "8aa21f659cd99222dfabdad7c5d584a0442bb254c166b66bfa4be92140338b99",
+    "tamanho": 6198893,
+    "notas": "Botões de avançar e retroceder: com seções marcadas, andam entre as seções; sem seções, andam 2 compassos.",
+    "data": "2026-12-30",
     "android": {
-      "versao": "1.20.2",
-      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.2/Estudio-Multitrack-1.20.2.apk",
-      "tamanho": 33845944,
-      "notas": "Corrigido: os botões de avançar e retroceder agora andam 2 compassos em qualquer música."
+      "versao": "1.20.3",
+      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.3/Estudio-Multitrack-1.20.3.apk",
+      "tamanho": 33845948
     }
   }
 }
