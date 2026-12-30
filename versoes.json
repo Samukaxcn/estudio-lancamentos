@@ -310,10 +310,10 @@
     "notas": "Layout novo estilo Playback: barra de transporte em cima, setlist em cartões com capas das músicas, tom e BPM em destaque, mixer com nomes estilo mesa de som e master vertical, botão EDITAR para marcações.",
     "data": "2026-12-19",
     "android": {
-      "versao": "1.20.0",
-      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.0/Estudio-Multitrack-1.20.0.apk",
-      "tamanho": 33846236,
-      "notas": "Tela nova para celular e tablet, sempre deitada e em tela cheia: seções, onda e mixer juntos numa tela só. Encostar no fader não muda mais o volume, só arrastar."
+      "versao": "1.20.1",
+      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.1/Estudio-Multitrack-1.20.1.apk",
+      "tamanho": 33845948,
+      "notas": "Próxima música sempre à vista, Estéreo | L/R e E/D de cada faixa na tela principal, faders, mute e solo menores."
     }
   }
 }
