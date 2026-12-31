@@ -301,18 +301,18 @@
   "multitrack": {
     "nome": "Estúdio Multitrack",
     "exe": "Estudio Multitrack.exe",
-    "versao": "1.20.3",
+    "versao": "1.21.0",
     "urls": [
-      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.3/Instalar-Estudio-Multitrack-1.20.3.exe"
+      "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.21.0/Instalar-Estudio-Multitrack-1.21.0.exe"
     ],
-    "sha256": "8aa21f659cd99222dfabdad7c5d584a0442bb254c166b66bfa4be92140338b99",
-    "tamanho": 6198893,
-    "notas": "Botões de avançar e retroceder: com seções marcadas, andam entre as seções; sem seções, andam 2 compassos.",
-    "data": "2026-12-30",
+    "sha256": "b2d491a46f05b6f2721f96f04eb76d1bf118a3383d7c3310e7cb3a3e3d9d84e6",
+    "tamanho": 6242174,
+    "notas": "Novo Click & Pad: busque a música pelo nome (ou cole o link do SongBPM) e o app preenche nome, BPM, tom e compasso. Botões ½ e ×2 para acertar o BPM.",
+    "data": "2026-12-31",
     "android": {
-      "versao": "1.20.3",
-      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.20.3/Estudio-Multitrack-1.20.3.apk",
-      "tamanho": 33845948
+      "versao": "1.21.0",
+      "url": "https://github.com/Samukaxcn/estudio-lancamentos/releases/download/multitrack-v1.21.0/Estudio-Multitrack-1.21.0.apk",
+      "tamanho": 33922712
     }
   }
 }
